@@ -1,2 +1,3 @@
 def clean_message(text):
-    return " ".join(text.split())
+    # TODO: trim the ends and collapse internal whitespace
+    return " ".join((text.split()))

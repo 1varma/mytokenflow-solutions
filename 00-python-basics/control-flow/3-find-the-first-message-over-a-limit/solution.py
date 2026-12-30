@@ -1,5 +1,7 @@
 def first_over(lengths, limit):
-    for i, n in enumerate(lengths):
-        if n > limit:
-            return i
+    counter = 0
+    for length in lengths:
+        if length > limit:
+            return counter
+        counter += 1
     return -1

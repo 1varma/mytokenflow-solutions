@@ -1,4 +1,6 @@
 def truncate(text, limit):
+    # TODO
     if len(text) <= limit:
         return text
-    return text[:limit - 3] + "..."
+    else:
+        return text[:limit-3]+"..."

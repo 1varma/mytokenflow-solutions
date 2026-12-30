@@ -1,7 +1,10 @@
 def total_tokens(messages):
+    if len(messages) <= 0:
+        return 0
+        
     total = 0
-    for m in messages:
-        if m["role"] == "system":
-            continue
-        total += m["tokens"]
+    for message in messages:
+        if message['role'] != 'system':
+            total += message['tokens']
+
     return total

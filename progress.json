@@ -1,17 +1,35 @@
 {
   "by_difficulty": {
-    "Easy": 1,
+    "Easy": 15,
     "Hard": 0,
-    "Medium": 0
+    "Medium": 4
   },
   "handle": "ajaws1999",
   "problems": [
-    "ml-production.monitoring.1"
+    "ml-production.monitoring.1",
+    "python-basics.collections.1",
+    "python-basics.collections.2",
+    "python-basics.control-flow.1",
+    "python-basics.control-flow.2",
+    "python-basics.control-flow.3",
+    "python-basics.control-flow.4",
+    "python-basics.control-flow.5",
+    "python-basics.control-flow.6",
+    "python-basics.control-flow.7",
+    "python-basics.control-flow.8",
+    "python-basics.strings.1",
+    "python-basics.strings.2",
+    "python-basics.strings.3",
+    "python-basics.strings.4",
+    "python-basics.strings.5",
+    "python-basics.strings.6",
+    "python-basics.strings.7",
+    "python-basics.strings.8"
   ],
-  "solved": 1,
+  "solved": 19,
   "topics": [
     {
-      "solved": 0,
+      "solved": 18,
       "step": 0,
       "title": "Python Foundations",
       "total": 56,
@@ -184,7 +202,140 @@
       "title": "Monitoring & ML system design",
       "total": 39,
       "track": "ml"
+    },
+    {
+      "solved": 0,
+      "step": 1,
+      "title": "SQL for data science",
+      "total": 30,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 2,
+      "title": "Product analytics",
+      "total": 30,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 3,
+      "title": "Experimentation in practice",
+      "total": 24,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 4,
+      "title": "Causal inference",
+      "total": 25,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 5,
+      "title": "Forecasting",
+      "total": 30,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 6,
+      "title": "Storytelling with data",
+      "total": 25,
+      "track": "ds"
+    },
+    {
+      "solved": 0,
+      "step": 1,
+      "title": "Spreadsheet logic for analysts",
+      "total": 25,
+      "track": "da"
+    },
+    {
+      "solved": 0,
+      "step": 2,
+      "title": "SQL patterns for analysts",
+      "total": 25,
+      "track": "da"
+    },
+    {
+      "solved": 0,
+      "step": 3,
+      "title": "Statistics for analysts",
+      "total": 25,
+      "track": "da"
+    },
+    {
+      "solved": 0,
+      "step": 4,
+      "title": "Business analysis cases",
+      "total": 25,
+      "track": "da"
+    },
+    {
+      "solved": 0,
+      "step": 1,
+      "title": "Business questions and KPIs",
+      "total": 20,
+      "track": "bi"
+    },
+    {
+      "solved": 0,
+      "step": 2,
+      "title": "Data modelling for BI",
+      "total": 20,
+      "track": "bi"
+    },
+    {
+      "solved": 0,
+      "step": 3,
+      "title": "Measures and DAX logic",
+      "total": 20,
+      "track": "bi"
+    },
+    {
+      "solved": 0,
+      "step": 4,
+      "title": "Dashboards and Visual BI",
+      "total": 43,
+      "track": "bi"
+    },
+    {
+      "solved": 0,
+      "step": 5,
+      "title": "Security, performance and governance",
+      "total": 20,
+      "track": "bi"
+    },
+    {
+      "solved": 0,
+      "step": 1,
+      "title": "Discovery, evals and sizing",
+      "total": 25,
+      "track": "fde"
+    },
+    {
+      "solved": 0,
+      "step": 2,
+      "title": "Enterprise integration",
+      "total": 25,
+      "track": "fde"
+    },
+    {
+      "solved": 0,
+      "step": 3,
+      "title": "Fine-tuning internals",
+      "total": 25,
+      "track": "fde"
+    },
+    {
+      "solved": 0,
+      "step": 4,
+      "title": "Generative video and world models",
+      "total": 25,
+      "track": "fde"
     }
   ],
-  "total": 993
+  "total": 1480
 }
