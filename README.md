@@ -1,10 +1,10 @@
 # MyTokenFlow progress: ajaws1999
 
-Solved **19** of 1480 problems (Easy 15, Medium 4, Hard 0).
+Solved **20** of 1486 problems (Easy 16, Medium 4, Hard 0).
 
 | Step | Topic | Solved |
 |---|---|---|
-| 0 | Python Foundations | 18/56 |
+| 0 | Python Foundations | 19/56 |
 | 1 | Python + APIs | 0/49 |
 | 2 | LLMs | 0/53 |
 | 3 | Embeddings | 0/36 |
@@ -40,7 +40,7 @@ Solved **19** of 1480 problems (Easy 15, Medium 4, Hard 0).
 | 3 | Statistics for analysts | 0/25 |
 | 4 | Business analysis cases | 0/25 |
 | 1 | Business questions and KPIs | 0/20 |
-| 2 | Data modelling for BI | 0/20 |
+| 2 | Data modelling for BI | 0/26 |
 | 3 | Measures and DAX logic | 0/20 |
 | 4 | Dashboards and Visual BI | 0/43 |
 | 5 | Security, performance and governance | 0/20 |
