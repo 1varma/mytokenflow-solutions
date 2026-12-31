@@ -23,5 +23,6 @@ For `[{"doc": "a", "text": "x"}, {"doc": "b", "text": "y"}, {"doc": "a", "text":
 | Version | Date | Runtime | Memory | Notes |
 |---|---|---|---|---|
 | v1 | 2026-12-31 | 0.2 ms | 39.5 MB |  |
+| v2 | 2026-12-31 | 0.2 ms | 39.6 MB |  |
 
 _Synced by MyTokenFlow._
