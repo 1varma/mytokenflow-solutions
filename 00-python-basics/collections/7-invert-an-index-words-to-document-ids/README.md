@@ -24,5 +24,6 @@ For `{"d1": "RAG uses retrieval", "d2": "retrieval is search"}` the result is `{
 | Version | Date | Runtime | Memory | Notes |
 |---|---|---|---|---|
 | v1 | 2027-01-01 | 0.4 ms | 39.6 MB |  |
+| v2 | 2027-01-01 | 0.4 ms | 39.6 MB |  |
 
 _Synced by MyTokenFlow._
